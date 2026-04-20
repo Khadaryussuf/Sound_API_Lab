@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Custom Audio Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="player">
+        <h2>Custom Audio Player</h2>
+
+        <audio id="audio">
+            <source src="audio.mp3" type="audio/mpeg">
+            Your browser does not support audio.
+        </audio>
+
+        <div class="controls">
+
+            <button id="playPause">Play</button>
+            <button id="mute">Mute</button>
+
+            <div class="row">
+                <button onclick="skip(-5)">-5s</button>
+                <button onclick="skip(5)">+5s</button>
+            </div>
+
+            <div class="row">
+                <label>Volume</label>
+                <input type="range" id="volume" min="0" max="1" step="0.1" value="1">
+            </div>
+
+            <div class="row">
+                <label>Speed</label>
+                <select id="speed">
+                    <option value="0.5">0.5x</option>
+                    <option value="1" selected>1x</option>
+                    <option value="1.5">1.5x</option>
+                    <option value="2">2x</option>
+                </select>
+            </div>
+
+            <div class="row">
+                <input type="range" id="progress" min="0" max="100" value="0">
+            </div>
+
+            <p>
+                <span id="time">0:00</span> /
+                <span id="duration">0:00</span>
+            </p>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
